@@ -1,0 +1,1 @@
+Contenido base de PurchaseFlow.tsx

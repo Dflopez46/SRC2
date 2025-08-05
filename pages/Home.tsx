@@ -1,0 +1,1 @@
+Contenido base de Home.tsx
